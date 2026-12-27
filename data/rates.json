@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:58:06Z",
-  "checked_at": "2026-12-27T06:58:06Z",
+  "updated_at": "2026-12-27T14:25:10Z",
+  "checked_at": "2026-12-27T14:25:10Z",
   "stable": [
     "USDT",
     "USDC",
@@ -24,7 +24,7 @@
       "coin": "USDT",
       "name": "USDT001",
       "type": "基础浮动+分档奖励",
-      "base": 1.529378,
+      "base": 1.527705,
       "bonus": [
         [
           0.0,
@@ -41,7 +41,7 @@
       "coin": "USDC",
       "name": "USDC001",
       "type": "基础浮动+分档奖励",
-      "base": 1.937862,
+      "base": 1.929112,
       "bonus": [
         [
           0.0,
@@ -58,7 +58,7 @@
       "coin": "FDUSD",
       "name": "FDUSD001",
       "type": "浮动",
-      "base": 0.43493200000000004,
+      "base": 0.431748,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -69,7 +69,7 @@
       "coin": "USD1",
       "name": "USD1001",
       "type": "浮动",
-      "base": 0.8190299999999999,
+      "base": 0.819335,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -80,7 +80,7 @@
       "coin": "TUSD",
       "name": "TUSD001",
       "type": "浮动",
-      "base": 2.25312,
+      "base": 2.253663,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -91,7 +91,7 @@
       "coin": "RLUSD",
       "name": "RLUSD001",
       "type": "浮动",
-      "base": 0.004726,
+      "base": 0.004778,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -102,7 +102,7 @@
       "coin": "BTC",
       "name": "BTC001",
       "type": "基础浮动+分档奖励",
-      "base": 0.04297,
+      "base": 0.042761,
       "bonus": [
         [
           0.0,
@@ -119,7 +119,7 @@
       "coin": "ETH",
       "name": "ETH001",
       "type": "基础浮动+分档奖励",
-      "base": 0.5908479999999999,
+      "base": 0.592512,
       "bonus": [
         [
           0.0,
@@ -136,7 +136,7 @@
       "coin": "SOL",
       "name": "SOL001",
       "type": "浮动",
-      "base": 0.9941169999999999,
+      "base": 1.0240900000000002,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -199,10 +199,10 @@
     },
     {
       "ex": "Gate",
-      "coin": "USDE",
+      "coin": "FDUSD",
       "name": "余币宝 Uni Lending",
       "type": "浮动（借贷市场）",
-      "base": 4.75,
+      "base": 0.1,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -210,32 +210,10 @@
     },
     {
       "ex": "Gate",
-      "coin": "SOL",
+      "coin": "USDT",
       "name": "余币宝 Uni Lending",
       "type": "浮动（借贷市场）",
-      "base": 2.9899999999999998,
-      "bonus": [],
-      "tiers": null,
-      "newuser": false,
-      "source": "Gate /api/v4/earn/uni/rate est_rate"
-    },
-    {
-      "ex": "Gate",
-      "coin": "USDC",
-      "name": "余币宝 Uni Lending",
-      "type": "浮动（借贷市场）",
-      "base": 0.59,
-      "bonus": [],
-      "tiers": null,
-      "newuser": false,
-      "source": "Gate /api/v4/earn/uni/rate est_rate"
-    },
-    {
-      "ex": "Gate",
-      "coin": "ETH",
-      "name": "余币宝 Uni Lending",
-      "type": "浮动（借贷市场）",
-      "base": 1.72,
+      "base": 1.48,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -254,10 +232,10 @@
     },
     {
       "ex": "Gate",
-      "coin": "USDT",
+      "coin": "USDC",
       "name": "余币宝 Uni Lending",
       "type": "浮动（借贷市场）",
-      "base": 1.5,
+      "base": 0.69,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -265,10 +243,32 @@
     },
     {
       "ex": "Gate",
-      "coin": "FDUSD",
+      "coin": "SOL",
       "name": "余币宝 Uni Lending",
       "type": "浮动（借贷市场）",
-      "base": 0.1,
+      "base": 3.0300000000000002,
+      "bonus": [],
+      "tiers": null,
+      "newuser": false,
+      "source": "Gate /api/v4/earn/uni/rate est_rate"
+    },
+    {
+      "ex": "Gate",
+      "coin": "USDE",
+      "name": "余币宝 Uni Lending",
+      "type": "浮动（借贷市场）",
+      "base": 4.75,
+      "bonus": [],
+      "tiers": null,
+      "newuser": false,
+      "source": "Gate /api/v4/earn/uni/rate est_rate"
+    },
+    {
+      "ex": "Gate",
+      "coin": "ETH",
+      "name": "余币宝 Uni Lending",
+      "type": "浮动（借贷市场）",
+      "base": 1.73,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -279,7 +279,7 @@
       "coin": "USD1",
       "name": "余币宝 Uni Lending",
       "type": "浮动（借贷市场）",
-      "base": 2.64,
+      "base": 0.8,
       "bonus": [],
       "tiers": null,
       "newuser": false,
@@ -698,24 +698,24 @@
       "stale": false,
       "n": 9,
       "error": null,
-      "updated_at": "2026-12-27T06:58:06Z",
-      "checked_at": "2026-12-27T06:58:06Z"
+      "updated_at": "2026-12-27T14:25:10Z",
+      "checked_at": "2026-12-27T14:25:10Z"
     },
     "OKX": {
       "ok": true,
       "stale": false,
       "n": 5,
       "error": null,
-      "updated_at": "2026-12-27T06:58:06Z",
-      "checked_at": "2026-12-27T06:58:06Z"
+      "updated_at": "2026-12-27T14:25:10Z",
+      "checked_at": "2026-12-27T14:25:10Z"
     },
     "Gate": {
       "ok": true,
       "stale": false,
       "n": 8,
       "error": null,
-      "updated_at": "2026-12-27T06:58:06Z",
-      "checked_at": "2026-12-27T06:58:06Z"
+      "updated_at": "2026-12-27T14:25:10Z",
+      "checked_at": "2026-12-27T14:25:10Z"
     },
     "Bitget": {
       "ok": false,
@@ -723,7 +723,7 @@
       "n": 17,
       "error": "HTTP 429（接口拒绝、限流或地区限制）",
       "updated_at": "2026-10-31T03:34:12Z",
-      "checked_at": "2026-12-27T06:58:06Z"
+      "checked_at": "2026-12-27T14:25:10Z"
     },
     "Bybit": {
       "ok": false,
@@ -731,7 +731,7 @@
       "n": 7,
       "error": "HTTP 403（接口拒绝、限流或地区限制）",
       "updated_at": "2026-12-24T01:17:14Z",
-      "checked_at": "2026-12-27T06:58:06Z"
+      "checked_at": "2026-12-27T14:25:10Z"
     }
   }
 }
